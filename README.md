@@ -507,7 +507,7 @@ ps -eLf | grep java | wc -l
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/your-repo.git
+git clone https://github.com/Cloud-Skylark/<repository-name>.git
 
 # Install dependencies
 mvn install
@@ -520,14 +520,15 @@ mvn test
 
 ## 🛠️ Author & Community
 
-This project is maintained by **[Harshhaa](https://github.com/NotHarshhaa)** 💡.
+This project is maintained by **[Badal Ahire (Cloudy)](https://github.com/Cloud-Skylark)**, a DevOps Engineer based in Pune, India.
+
 Your feedback and contributions are welcome!
 
 📧 **Connect with me:**
-- **GitHub**: [@NotHarshhaa](https://github.com/NotHarshhaa)
-- **Blog**: [ProDevOpsGuy](https://blog.prodevopsguytech.com)
-- **Telegram Community**: [Join Here](https://t.me/prodevopsguy)
-- **LinkedIn**: [Harshhaa Vardhan Reddy](https://www.linkedin.com/in/harshhaa-vardhan-reddy/)
+- **GitHub**: [@Cloud-Skylark](https://github.com/Cloud-Skylark)
+- **Email**: [Cloudyskylark19@gmail.com](mailto:Cloudyskylark19@gmail.com)
+- **LinkedIn**: [Badal Ahire](https://www.linkedin.com/in/badal-ahire-45977b294/)
+- **Instagram**: [@dev.cloudy19](https://www.instagram.com/dev.cloudy19/)
 
 ---
 
